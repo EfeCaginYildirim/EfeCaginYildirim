@@ -1,4 +1,4 @@
-### Efe Çağın Yıldırım
+### Efe Cagin Yildirim
 
 Electronics & Industrial Computing student at INSA Rennes.  
 Erasmus at Politecnico di Torino, Feb–Jun 2027.  
