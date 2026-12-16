@@ -14,7 +14,7 @@ Looking for an internship from July 2027 in embedded systems, electronics or dat
 **Skills**
 
 - Programming · C, C++, Java, Python, SQL, VHDL, Bash
-- Embedded · STM32, FPGA, Quartus Prime, ModelSim, UART, Linux
+- Embedded · STM32, FPGA, Quartus Prime, ModelSim, Linux
 - Electronics · analog electronics, signal processing, filtering, OrCAD, PSpice, KiCad
 - Data & ML · NumPy, pandas, Matplotlib, Seaborn, scikit-learn, Plotly Dash, Folium, Jupyter
 - Tools · MATLAB, Simulink, Git, GitLab, Maven, CATIA
